@@ -1,0 +1,14 @@
+directories:
+  output: releases
+  buildResources: buildResources
+appId: com.alibis.app
+productName: Alibis
+files:
+  - filter:
+      - dist/**
+      - electron-main.js
+      - package.json
+win:
+  target:
+    - nsis
+electronVersion: 26.6.10
