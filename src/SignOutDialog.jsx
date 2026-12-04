@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Artur Borges de Carvalho (Borges-AC)
+// Licensed under the MIT License. See LICENSE file in the project root.
+
 export default function SignOutDialog({ onCancel, onConfirm, loading }) {
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center bg-[#06152c]/60 px-5 py-8 backdrop-blur-sm">

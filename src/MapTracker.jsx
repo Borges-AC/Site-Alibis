@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Artur Borges de Carvalho (Borges-AC)
+// Licensed under the MIT License. See LICENSE file in the project root.
+
 import { useEffect, useRef, useState } from 'react'
 import { onAuthStateChanged } from 'firebase/auth'
 import { collection, doc, onSnapshot, query, where, limit } from 'firebase/firestore'

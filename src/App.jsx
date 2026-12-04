@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Artur Borges de Carvalho (Borges-AC)
+// Licensed under the MIT License. See LICENSE file in the project root.
+
 import { useEffect, useState } from 'react'
 import { auth, firestore } from './firebase'
 import {

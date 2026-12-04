@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Artur Borges de Carvalho (Borges-AC)
+// Licensed under the MIT License. See LICENSE file in the project root.
+
 const firebaseErrorMessages = {
   'auth/account-exists-with-different-credential': 'Já existe uma conta com este email usando outro método de acesso.',
   'auth/app-not-authorized': 'Este aplicativo não está autorizado no projeto Firebase configurado.',

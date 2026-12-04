@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Artur Borges de Carvalho (Borges-AC)
+// Licensed under the MIT License. See LICENSE file in the project root.
+
 const { app, BrowserWindow } = require('electron')
 const path = require('path')
 

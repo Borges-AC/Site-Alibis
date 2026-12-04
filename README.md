@@ -23,3 +23,7 @@ O Firebase é configurado por variáveis de ambiente `VITE_FIREBASE_*`, definida
 A configuração web do Firebase é incorporada ao aplicativo no navegador. Não coloque credenciais administrativas ou outros segredos nessas variáveis.
 
 Opcionalmente, `VITE_APK_URL` pode apontar o botão de download para um APK hospedado em uma URL pública.
+
+## Licença
+
+Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes.
