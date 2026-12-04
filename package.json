@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "author": "Artur Borges de Carvalho",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "main": "electron-main.js",
   "scripts": {
     "dev": "vite",
@@ -38,7 +38,9 @@
     "files": [
       "dist/**",
       "electron-main.js",
-      "package.json"
+      "package.json",
+      "LICENSE",
+      "NOTICE"
     ],
     "win": {
       "target": [

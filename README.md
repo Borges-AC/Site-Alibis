@@ -24,6 +24,8 @@ A configuração web do Firebase é incorporada ao aplicativo no navegador. Não
 
 Opcionalmente, `VITE_APK_URL` pode apontar o botão de download para um APK hospedado em uma URL pública.
 
-## Licença
+## Autoria e licença
 
-Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes.
+Copyright (c) 2026 Artur Borges de Carvalho (Borges-AC).
+
+Este projeto está sob a Apache License 2.0. Consulte [LICENSE](./LICENSE) e [NOTICE](./NOTICE). Ao redistribuir o projeto ou obras derivadas, preserve os avisos de copyright e atribuição aplicáveis, conforme os termos da licença.
